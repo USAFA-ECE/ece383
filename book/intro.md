@@ -4,7 +4,7 @@
 - Dr George York
 
 ## 📝 Course information
-
+- [syllabus](syllabus.md) 
 
 ```{tableofcontents}
 ```
