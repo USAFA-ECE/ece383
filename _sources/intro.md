@@ -5,6 +5,6 @@
 
 ## 📝 Course information
 - [syllabus](syllabus.md) 
-
+- [schedule](schedule.md)
 ```{tableofcontents}
 ```
