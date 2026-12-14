@@ -7,7 +7,7 @@
 ## HW3_CODE
 ### Part 1: Digital (simulator)
 
-- Create a schematic in Digital (see resources section below), similar to the one at the end of lecture 3, for the following circuits.
+- Create a schematic in Digital (see resources section below), similar to the one at the end of lecture 3, for the following circuits. [alternative: if you do not want to use the autograder and Digital.exe for this part, you can instead email your instructor a pdf file with the answers to a through d]
 
 You may use comparators, muxes and adders, as well as wires, constants, and splitters.  Do NOT use memory-type devices like Lookup Tables or RAM.  Whenever possible reduce the number of devices required to realize the design. You should assume that X, Y, and Z are unsigned(3 downto O).
 
