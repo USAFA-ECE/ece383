@@ -41,10 +41,10 @@ This schedule is subject to change as appropriate.
 | 25     | Lab 3: Oscilloscope Control | <ul><li>Laptop/FPGA needed </li></ul>  | [Lab3-GateCheck3](Assignments/lab3.md) due taps  |
 | 26     | Lab 3: Oscilloscope Control | <ul><li>Laptop/FPGA needed </li></ul>  | [Lab3-Functionality](Assignments/lab3.md) due taps  |
 | 27     | Direct Digital Synthesis    | <ul><li>read [L27_notes](Lectures/lecture27.md) (U) </li><li>Laptop/FPGA needed </li><li>lesson slides are on course TEAMs site</li></ul>  | <ul><li>[Lab3-README](Assignments/lab3.md) due BOC</li><li>[Lab 5: Final Project Proposal](Assignments/project.md) due taps</li></ul>|
-| 28     | Direct Digital Synthesis    | <ul><li>[HW12](Assignments/homework12.md) due BOC</li><li>read [L28_notes](Lectures/lecture28.md) (U) </li><li>Laptop/FPGA needed </li><li> lesson slides are on course TEAMs site</li></ul>  |        | 
-| 29     | [Lab 4: Function Generator](Assignments/lab4.md) Audio Generator? | <ul><li>[HW13](Assignments/homework13.md) due BOC </li><li>[Lab4-Gate Check1](Assignments/lab4.md) due taps L29 </li><li>Laptop/FPGA needed </li></ul> |        |
-| 30     | Lab 4: Function Generator | <ul><li>[Lab4-Gate Check2](Assignments/lab4.md) due taps L30 </li><li>Laptop/FPGA needed </li></ul> |        |
-| 31     | Lab 4: Function Generator | <ul><li>[Lab4-Functionality](Assignments/lab4.md) due taps L31 </li><li>Laptop/FPGA needed </li></ul> |        |
+| 28     | Direct Digital Synthesis    | <ul><li>read [L28_notes](Lectures/lecture28.md) (U) </li><li>Laptop/FPGA needed </li><li> lesson slides are on course TEAMs site</li></ul>  | [HW12](Assignments/homework12.md) due BOC  | 
+| 29     | [Lab 4: Function Generator](Assignments/lab4.md) Audio Generator? | <ul><li>Laptop/FPGA needed </li></ul> | <ul><li>[HW13](Assignments/homework13.md) due BOC</li><li>[Lab4-Gate Check1](Assignments/lab4.md) due taps</li></ul> |
+| 30     | Lab 4: Function Generator | <ul><li>Laptop/FPGA needed </li></ul> | [Lab4-Gate Check2](Assignments/lab4.md) due taps  |
+| 31     | Lab 4: Function Generator | <ul><li>Laptop/FPGA needed </li></ul> | [Lab4-Functionality](Assignments/lab4.md) due taps |
 | 32     | GR2  |   GR2                   | GR2  |
 | 33     | [Lab 5: Final Project](Assignments/project.md)          | <ul><li>[Lab4](Assignments/lab4.md) due BOC  </li><li>Laptop/FPGA needed </li></ul>|     |
 | 34     | Lab 5: Final Project             |  <ul><li>[Lab 5: Final Project Plan](Assignments/project.md) and revised proposal due BOC  </li><li>Laptop/FPGA needed   </li></ul>      |           |
