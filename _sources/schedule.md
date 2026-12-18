@@ -46,12 +46,12 @@ This schedule is subject to change as appropriate.
 | 30     | Lab 4: Function Generator | <ul><li>Laptop/FPGA needed </li></ul> | [Lab4-Gate Check2](Assignments/lab4.md) due taps  |
 | 31     | Lab 4: Function Generator | <ul><li>Laptop/FPGA needed </li></ul> | [Lab4-Functionality](Assignments/lab4.md) due taps |
 | 32     | GR2  |   GR2                   | GR2  |
-| 33     | [Lab 5: Final Project](Assignments/project.md)          | <ul><li>[Lab4](Assignments/lab4.md) due BOC  </li><li>Laptop/FPGA needed </li></ul>|     |
-| 34     | Lab 5: Final Project             |  <ul><li>[Lab 5: Final Project Plan](Assignments/project.md) and revised proposal due BOC  </li><li>Laptop/FPGA needed   </li></ul>      |           |
+| 33     | [Lab 5: Final Project](Assignments/project.md)          | <ul><li>Laptop/FPGA needed </li></ul>| [Lab4](Assignments/lab4.md) due BOC |
+| 34     | Lab 5: Final Project             |  <ul><li>Laptop/FPGA needed   </li></ul>      | [Lab 5: Final Project Plan](Assignments/project.md) and revised proposal due BOC  |
 | 35     | Lab 5: Final Project             |  <ul><li>Laptop/FPGA needed </li></ul>         |                                 |
 | 36     | Lab 5: Final Project             |  <ul><li>Laptop/FPGA needed </li></ul>         |                                 |
 | 37     | Lab 5: Final Project             |  <ul><li>Laptop/FPGA needed </li></ul>         |                                 |
 | 38     | Lab 5: Final Project             |  <ul><li>Laptop/FPGA needed </li></ul>         |                                 |
 | 39     | Lab 5: Final Project             |  <ul><li>Laptop/FPGA needed </li></ul>         |                                 |
-| 40     | Final Project Presentation/Demo Day  | <ul><li>[Lab 5: Functionality](Assignments/project.md) due BOC </li><li> [Lab 5: Presentation Slides](Assignments/project.md) due BOC </li><li>Laptop/FPGA needed  </li></ul>                    |  [Lab 5: Presentation_Demo](Assignments/project.md)  |
-| 41     | Final Report                     | <ul><li> [Lab 5: Final Report](Assignments/project.md)    due taps L41 </li><li>Laptop/FPGA needed  </li></ul> |         |
+| 40     | Final Project Presentation/Demo Day  | <ul><li>Laptop/FPGA needed  </li></ul>                    | <ul><li>[Lab 5: Functionality](Assignments/project.md) due BOC </li><li> [Lab 5: Presentation Slides](Assignments/project.md) due BOC </li><li>[Lab 5: Presentation_Demo](Assignments/project.md) </li></ul> |
+| 41     | Final Report                     | <ul><li>Laptop/FPGA needed  </li></ul> | [Lab 5: Final Report](Assignments/project.md) due taps |
