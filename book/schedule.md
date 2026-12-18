@@ -32,15 +32,15 @@ This schedule is subject to change as appropriate.
 | 16     | Lab 2: Data acquisition, storage, and display    | <ul><li>Laptop/FPGA needed </li></ul>  | [Lab2-GateCheck3](Assignments/lab2.md) due BOC  |
 | 17     | Lab 2: Data acquisition, storage, and display    | <ul><li>Laptop/FPGA needed </li></ul>  |  [Lab2-Functionality](Assignments/lab2.md) due taps  |
 | 18     | GR1                                              |  GR1                    | GR1    |
-| 19     | Soft CPU: do ICE 1                               | <ul><li>[Lab2-README](Assignments/lab2.md) due BOC</li><li>read [L19_notes](Lectures/lecture19.md) (U) </li><li>Laptop/FPGA needed </li></ul>  |        |
-| 20     | Soft CPU: do ICE 2                               | <ul><li>[HW9 - ICE 1](Assignments/homework9.md) due BOC </li><li>Laptop/FPGA needed </li></ul>  |        |
-| 21     | Soft CPU: do ICE 3                               | <ul><li>[ICE 2](Assignments/ice2.md) due BOC</li><li>read [L21_notes](Lectures/lecture21.md) (U)</li><li>[Final Project ideas](https://usafa-ece.github.io/ece383/final_project_gallery.html) (U)</li><li>[final project ideas](https://georgeyork.github.io/ECE383_web/lab/lab5/ideas.html) (S) </li><li>Laptop/FPGA needed </li></ul>  |        |
-| 22     | [Lab 3: Oscilloscope Control](Assignments/lab3.md) | <ul><li>[ICE 3](Assignments/ice3.md) due BOC  </li><li>Laptop/FPGA needed </li></ul>  |        |
-| 23     | Lab 3: Oscilloscope Control | <ul><li>[Lab3-GateCheck1](Assignments/lab3.md) due BOC </li><li>Laptop/FPGA needed </li></ul>  |        |
-| 24     | Lab 3: Oscilloscope Control | <ul><li>[Lab3-GateCheck2](Assignments/lab3.md) due BOC </li><li>Laptop/FPGA needed </li></ul>  |        |
-| 25     | Lab 3: Oscilloscope Control | <ul><li>[Lab3-GateCheck3](Assignments/lab3.md) due taps </li><li>Laptop/FPGA needed </li></ul> |        |
-| 26     | Lab 3: Oscilloscope Control | <ul><li>[Lab3-Functionality](Assignments/lab3.md) due taps </li><li>Laptop/FPGA needed </li></ul>  |       |
-| 27     | Direct Digital Synthesis    | <ul><li>[Lab3-README](Assignments/lab3.md) due BOC</li><li>[Lab 5: Final Project Proposal](Assignments/project.md) due taps</li><li>read [L27_notes](Lectures/lecture27.md) (U) </li><li>Laptop/FPGA needed </li><li>lesson slides are on course TEAMs site</li></ul>  |        |
+| 19     | Soft CPU: do ICE 1                               | <ul><li>read [L19_notes](Lectures/lecture19.md) (U) </li><li>Laptop/FPGA needed </li></ul>  | [Lab2-README](Assignments/lab2.md) due BOC  |
+| 20     | Soft CPU: do ICE 2                               | <ul><li>Laptop/FPGA needed </li></ul>  |  [HW9 - ICE 1](Assignments/homework9.md) due BOC   |
+| 21     | Soft CPU: do ICE 3                               | <ul><li>read [L21_notes](Lectures/lecture21.md) (U)</li><li>[Final Project ideas](https://usafa-ece.github.io/ece383/final_project_gallery.html) (U)</li><li>[final project ideas](https://georgeyork.github.io/ECE383_web/lab/lab5/ideas.html) (S) </li><li>Laptop/FPGA needed </li></ul>  | [ICE 2](Assignments/ice2.md) due BOC  |
+| 22     | [Lab 3: Oscilloscope Control](Assignments/lab3.md) | <ul><li>Laptop/FPGA needed </li></ul>  |  [ICE 3](Assignments/ice3.md) due BOC  |
+| 23     | Lab 3: Oscilloscope Control | <ul><li>Laptop/FPGA needed </li></ul>  | [Lab3-GateCheck1](Assignments/lab3.md) due BOC   |
+| 24     | Lab 3: Oscilloscope Control | <ul><li>Laptop/FPGA needed </li></ul>  | [Lab3-GateCheck2](Assignments/lab3.md) due BOC |
+| 25     | Lab 3: Oscilloscope Control | <ul><li>Laptop/FPGA needed </li></ul>  | [Lab3-GateCheck3](Assignments/lab3.md) due taps  |
+| 26     | Lab 3: Oscilloscope Control | <ul><li>Laptop/FPGA needed </li></ul>  | [Lab3-Functionality](Assignments/lab3.md) due taps  |
+| 27     | Direct Digital Synthesis    | <ul><li>read [L27_notes](Lectures/lecture27.md) (U) </li><li>Laptop/FPGA needed </li><li>lesson slides are on course TEAMs site</li></ul>  | <ul><li>[Lab3-README](Assignments/lab3.md) due BOC</li><li>[Lab 5: Final Project Proposal](Assignments/project.md) due taps</li></ul>|
 | 28     | Direct Digital Synthesis    | <ul><li>[HW12](Assignments/homework12.md) due BOC</li><li>read [L28_notes](Lectures/lecture28.md) (U) </li><li>Laptop/FPGA needed </li><li> lesson slides are on course TEAMs site</li></ul>  |        | 
 | 29     | [Lab 4: Function Generator](Assignments/lab4.md) Audio Generator? | <ul><li>[HW13](Assignments/homework13.md) due BOC </li><li>[Lab4-Gate Check1](Assignments/lab4.md) due taps L29 </li><li>Laptop/FPGA needed </li></ul> |        |
 | 30     | Lab 4: Function Generator | <ul><li>[Lab4-Gate Check2](Assignments/lab4.md) due taps L30 </li><li>Laptop/FPGA needed </li></ul> |        |
