@@ -10,16 +10,16 @@ This schedule is subject to change as appropriate.
 </li><li> (U) Understand: Comprehend the content accurately. Read and Comprehend.
 </li><li> (E) Engage: Critically think about and apply what you read. Critique, compare, create </li></ul> 
 
-**Last Updated: 14 October 2026**
+**Last Updated: 18 December 2026**
 
 | Lesson |                           Topic                  |   Pre-Flight            |     Graded Event                     |
 |:------:|--------------------------------------------------|:--------------------|:-----------------------------------------:|
 | 1      | Lec 1: Intro, VHDL, Digital Systems Design       | <ul><li> read 1.1-1.7 (U)</li><li>read [L1_notes](Lectures/lecture01.md) (U)</li><li>[Final Project ideas](https://usafa-ece.github.io/ece383/final_project_gallery.html) (S) </li><li>[final project ideas](https://georgeyork.github.io/ECE383_web/lab/lab5/ideas.html) (S) </li><li>Laptop/FPGA needed </li><li>lesson slides are on course TEAMs</li></ul>  |      |
-| 2      | Lec 2: Digital Systems, hierarchical design, testbench | <ul><li>[HW1](Assignments/homework1.md) due BOC </li><li>read 2.1, 2.2.1, 2.2.2 (U)</li><li>read [L2_notes](Lectures/lecture02.md) (U) </li><li>Laptop/FPGA needed  </li><li>lesson slides are on course TEAMs</li></ul> |    |
-| 3      | Lec 3: Combinational elements, unsigned, constraints file, synthesis | <ul><li>[HW2](Assignments/homework2.md) due BOC </li><li>read 3.5.4, 4.2.3, 4.3.1 (U) </li><li>read [L3_notes](Lectures/lecture03.md) (U) </li><li>Laptop/FPGA needed </li><li>lesson slides are on course TEAMs</li></ul> |    |
-| 4      | Lec 4: Sequential elements                       | <ul><li>[HW3](Assignments/homework3.md) due BOC </li><li>read 5.1,5.2,5.7,5.8 (U) </li><li>read [L4_notes](Lectures/lecture04.md) (U)  </li><li>Laptop/FPGA needed </li><li>lesson slides are on course TEAMs</li></ul> |    |
-| 5      | Lec 5: Combinations of elements, Lab intro       | <ul><li>[HW4](Assignments/homework4.md) due BOC </li><li>read 7.2 (U) </li><li>read [L5_notes](Lectures/lecture05.md) (U) </li><li>Laptop/FPGA needed </li><li>lesson slides are on course TEAMs</li></ul> |    |
-| 6      | [Lab 1: VGA Synchronization](Assignments/lab1.md)|  <ul><li>[HW5](Assignments/homework5.md)  due BOC </li><li> [Lab1-GateCheck1](Assignments/lab1.md) due taps L6 </li><li>Laptop/FPGA needed </li></ul>  |        |
+| 2      | Lec 2: Digital Systems, hierarchical design, testbench | <ul><li>read 2.1, 2.2.1, 2.2.2 (U)</li><li>read [L2_notes](Lectures/lecture02.md) (U) </li><li>Laptop/FPGA needed  </li><li>lesson slides are on course TEAMs</li></ul> | [HW1](Assignments/homework1.md) due BOC |
+| 3      | Lec 3: Combinational elements, unsigned, constraints file, synthesis | <ul><li>read 3.5.4, 4.2.3, 4.3.1 (U) </li><li>read [L3_notes](Lectures/lecture03.md) (U) </li><li>Laptop/FPGA needed </li><li>lesson slides are on course TEAMs</li></ul> | [HW2](Assignments/homework2.md) due BOC  |
+| 4      | Lec 4: Sequential elements                       | <ul><li>read 5.1,5.2,5.7,5.8 (U) </li><li>read [L4_notes](Lectures/lecture04.md) (U)  </li><li>Laptop/FPGA needed </li><li>lesson slides are on course TEAMs</li></ul> | [HW3](Assignments/homework3.md) due BOC |
+| 5      | Lec 5: Combinations of elements, Lab intro       | <ul><li>read 7.2 (U) </li><li>read [L5_notes](Lectures/lecture05.md) (U) </li><li>Laptop/FPGA needed </li><li>lesson slides are on course TEAMs</li></ul> | [HW4](Assignments/homework4.md) due BOC |
+| 6      | [Lab 1: VGA Synchronization](Assignments/lab1.md)|  <ul><li>Laptop/FPGA needed </li></ul>  | <ul><li>[HW5](Assignments/homework5.md) due BOC</li><li> [Lab1-GateCheck1](Assignments/lab1.md) due taps</li></ul> |
 | 7      | Lab 1: VGA Synchronization                       |  <ul><li>[Lab1-GateCheck2](Assignments/lab1.md) due taps L7 </li><li>Laptop/FPGA needed  </li></ul>  |        |
 | 8      | Lab 1: VGA Synchronization                       |  <ul><li>[Lab1-Functionality](Assignments/lab1.md) due taps L8 </li><li>Laptop/FPGA needed  </li></ul>  |        | 
 | 9      | Finite State Machines                            |  <ul><li>[Lab1-README](Assignments/lab1.md) due taps L9 </li><li>read 10.2.1, 10.3.2, 10.4, 10.6.1 (U)</li><li>read [L9_notes](Lectures/lecture09.md) (U) </li><li>Laptop/FPGA needed </li><li>lesson slides are on course TEAMs site</li></ul>  |                                           |
